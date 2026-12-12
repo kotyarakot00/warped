@@ -1,158 +1,62 @@
 name: Update WARP Keys
-
 on:
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Generate 25 WARP-over-WARP test nodes
+      - name: Update warp.json from XrayWARP_11.json
         run: |
           python3 - << 'EOF'
-          import json, urllib.request, base64
+          import json, urllib.request, base64, copy
           from cryptography.hazmat.primitives.asymmetric import x25519
           from cryptography.hazmat.primitives import serialization
 
-          def register_warp():
-              priv = x25519.X25519PrivateKey.generate()
-              priv_b64 = base64.b64encode(priv.private_bytes(
-                  serialization.Encoding.Raw,
-                  serialization.PrivateFormat.Raw,
-                  serialization.NoEncryption()
-              )).decode()
-              pub_b64 = base64.b64encode(priv.public_key().public_bytes(
-                  serialization.Encoding.Raw,
-                  serialization.PublicFormat.Raw
-              )).decode()
+          priv = x25519.X25519PrivateKey.generate()
+          priv_b64 = base64.b64encode(priv.private_bytes(serialization.Encoding.Raw, serialization.PrivateFormat.Raw, serialization.NoEncryption())).decode()
+          pub_b64 = base64.b64encode(priv.public_key().public_bytes(serialization.Encoding.Raw, serialization.PublicFormat.Raw)).decode()
 
-              api_url = "https://" + "api." + "cloudflareclient" + ".com/v0a2158/reg"
-              req = urllib.request.Request(
-                  api_url,
-                  data=json.dumps({"key": pub_b64, "tos": "2026-01-01T00:00:00.000Z"}).encode(),
-                  headers={"Content-Type": "application/json", "User-Agent": "okhttp/3.12.1"}
-              )
-              with urllib.request.urlopen(req) as resp:
-                  data = json.loads(resp.read().decode())
+          url = "https://api." + "cloudflareclient" + ".com/v0a2158/reg"
+          req = urllib.request.Request(url, data=json.dumps({"key": pub_b64, "tos": "2026-01-01T00:00:00.000Z"}).encode(), headers={"Content-Type": "application/json", "User-Agent": "okhttp/3.12.1"})
+          data = json.loads(urllib.request.urlopen(req).read().decode())
 
-              return {
-                  "priv": priv_b64,
-                  "v4": data["config"]["interface"]["addresses"]["v4"] + "/32",
-                  "peer_pub": data["config"]["peers"][0]["public_key"]
-              }
+          v4 = data["config"]["interface"]["addresses"]["v4"] + "/32"
+          peer_pub = data["config"]["peers"][0]["public_key"]
 
-          acc1 = register_warp()
-          acc2 = register_warp()
+          with open("XrayWARP_11.json", "r", encoding="utf-8") as f:
+              base = json.load(f)
 
-          subnets = [
-              "188.114.96", "188.114.97", "188.114.98", "188.114.99",
-              "162.159.195", "162.159.198", "8.35.211"
-          ]
+          subnets = ["188.114.96", "188.114.97", "188.114.98", "188.114.99", "162.159.195", "162.159.198", "8.35.211"]
           ports = [2408, 500, 1701, 4500, 854, 894, 908, 939, 955]
 
           nodes = []
           for i in range(1, 26):
-              sub = subnets[(i - 1) % len(subnets)]
-              octet = ((i * 43 + 11) % 250) + 2
-              port = ports[(i - 1) % len(ports)]
-              ep1 = f"{sub}.{octet}:{port}"
-
-              sub2 = subnets[i % len(subnets)]
-              octet2 = (((i + 5) * 43 + 11) % 250) + 2
-              ep2 = f"{sub2}.{octet2}:2408"
-
-              nodes.append({
-                  "remarks": f"WARP {i}",
-                  "log": {"loglevel": "warning"},
-                  "dns": {
-                      "servers": ["9.9.9.9", "149.112.112.112"],
-                      "queryStrategy": "UseIPv4"
-                  },
-                  "inbounds": [
-                      {
-                          "tag": "socks-in",
-                          "port": 10808,
-                          "listen": "127.0.0.1",
-                          "protocol": "socks",
-                          "settings": {"udp": True},
-                          "sniffing": {"enabled": True, "destOverride": ["http", "tls", "quic"]}
-                      }
-                  ],
-                  "outbounds": [
-                      {
-                          "tag": "warp-exit",
-                          "protocol": "wireguard",
-                          "settings": {
-                              "secretKey": acc2["priv"],
-                              "address": [acc2["v4"]],
-                              "mtu": 1280,
-                              "peers": [
-                                  {
-                                      "publicKey": acc2["peer_pub"],
-                                      "allowedIPs": ["0.0.0.0/0"],
-                                      "endpoint": ep2
-                                  }
-                              ]
-                          },
-                          "streamSettings": {
-                              "sockopt": {
-                                  "dialerProxy": "warp-entry"
-                              }
-                          }
-                      },
-                      {
-                          "tag": "warp-entry",
-                          "protocol": "wireguard",
-                          "settings": {
-                              "secretKey": acc1["priv"],
-                              "address": [acc1["v4"]],
-                              "mtu": 1360,
-                              "noises": [
-                                  {
-                                      "type": "rand",
-                                      "packet": "23-emergency-services",
-                                      "delay": "10-50"
-                                  }
-                              ],
-                              "peers": [
-                                  {
-                                      "publicKey": acc1["peer_pub"],
-                                      "allowedIPs": ["0.0.0.0/0"],
-                                      "endpoint": ep1
-                                  }
-                              ]
-                          }
-                      },
-                      {
-                          "tag": "direct",
-                          "protocol": "freedom"
-                      }
-                  ],
-                  "routing": {
-                      "domainStrategy": "IPIfNonMatch",
-                      "rules": [
-                          {
-                              "type": "field",
-                              "network": "tcp,udp",
-                              "outboundTag": "warp-exit"
-                          }
-                      ]
-                  }
-              })
+              n = copy.deepcopy(base)
+              ep = f"{subnets[(i-1)%len(subnets)]}.{((i*43+11)%250)+2}:{ports[(i-1)%len(ports)]}"
+              n["remarks"] = f"WARP {i}"
+              if "dns" in n:
+                  n["dns"]["servers"] = ["9.9.9.9", "149.112.112.112"]
+              if "routing" in n:
+                  n["routing"]["rules"] = [{"network": "tcp,udp", "outboundTag": "warp", "type": "field"}]
+              for out in n.get("outbounds", []):
+                  if out.get("protocol") == "wireguard":
+                      out["settings"]["secretKey"] = priv_b64
+                      out["settings"]["address"] = [v4]
+                      out["settings"]["mtu"] = 1280
+                      out["settings"]["peers"][0]["publicKey"] = peer_pub
+                      out["settings"]["peers"][0]["endpoint"] = ep
+              nodes.append(n)
 
           with open("warp.json", "w", encoding="utf-8") as f:
               json.dump(nodes, f, separators=(",", ":"))
           EOF
-
-      - name: Commit 25 test nodes
+      - name: Commit
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add warp.json
-          git commit -m "Test 25 WARP-over-WARP nodes" || exit 0
+          git commit -m "Update 25 nodes from template" || exit 0
           git push
