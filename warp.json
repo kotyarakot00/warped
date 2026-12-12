@@ -644,7 +644,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.192.228:854",
+                        "endpoint": "162.159.195.228:854",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -790,7 +790,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.193.21:894",
+                        "endpoint": "162.159.198.21:894",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -936,7 +936,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.195.64:908",
+                        "endpoint": "8.35.211.64:908",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -1082,7 +1082,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.197.107:939",
+                        "endpoint": "188.114.96.107:939",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -1228,7 +1228,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.198.150:955",
+                        "endpoint": "188.114.97.150:955",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -1374,7 +1374,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.34.146.193:2408",
+                        "endpoint": "188.114.98.193:2408",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -1520,7 +1520,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.35.211.236:500",
+                        "endpoint": "188.114.99.236:500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -1666,7 +1666,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.96.29:1701",
+                        "endpoint": "162.159.195.29:1701",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -1812,7 +1812,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.97.72:4500",
+                        "endpoint": "162.159.198.72:4500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -1958,7 +1958,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.98.115:854",
+                        "endpoint": "8.35.211.115:854",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -2104,7 +2104,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.99.158:894",
+                        "endpoint": "188.114.96.158:894",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -2250,7 +2250,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.192.201:908",
+                        "endpoint": "188.114.97.201:908",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -2396,7 +2396,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.193.244:939",
+                        "endpoint": "188.114.98.244:939",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -2542,7 +2542,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.195.37:955",
+                        "endpoint": "188.114.99.37:955",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -2688,7 +2688,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.197.80:2408",
+                        "endpoint": "162.159.195.80:2408",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -2980,7 +2980,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.34.146.166:1701",
+                        "endpoint": "8.35.211.166:1701",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -3126,7 +3126,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.35.211.209:4500",
+                        "endpoint": "188.114.96.209:4500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -3272,7 +3272,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.96.2:854",
+                        "endpoint": "188.114.97.2:854",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -3418,7 +3418,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.97.45:894",
+                        "endpoint": "188.114.98.45:894",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -3564,7 +3564,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.98.88:908",
+                        "endpoint": "188.114.99.88:908",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -3710,7 +3710,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.99.131:939",
+                        "endpoint": "162.159.195.131:939",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -3856,7 +3856,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.192.174:955",
+                        "endpoint": "162.159.198.174:955",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -4002,7 +4002,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.193.217:2408",
+                        "endpoint": "8.35.211.217:2408",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -4148,7 +4148,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.195.10:500",
+                        "endpoint": "188.114.96.10:500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -4294,7 +4294,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.197.53:1701",
+                        "endpoint": "188.114.97.53:1701",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -4440,7 +4440,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.198.96:4500",
+                        "endpoint": "188.114.98.96:4500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -4586,7 +4586,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.34.146.139:854",
+                        "endpoint": "188.114.99.139:854",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -4732,7 +4732,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.35.211.182:894",
+                        "endpoint": "162.159.195.182:894",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -4878,7 +4878,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.96.225:908",
+                        "endpoint": "162.159.198.225:908",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -5024,7 +5024,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.97.18:939",
+                        "endpoint": "8.35.211.18:939",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -5170,7 +5170,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.98.61:955",
+                        "endpoint": "188.114.96.61:955",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -5316,7 +5316,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.99.104:2408",
+                        "endpoint": "188.114.97.104:2408",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -5462,7 +5462,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.192.147:500",
+                        "endpoint": "188.114.98.147:500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -5608,7 +5608,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.193.190:1701",
+                        "endpoint": "188.114.99.190:1701",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -5900,7 +5900,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.197.26:854",
+                        "endpoint": "162.159.198.26:854",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -6046,7 +6046,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.198.69:894",
+                        "endpoint": "8.35.211.69:894",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -6192,7 +6192,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.34.146.112:908",
+                        "endpoint": "188.114.96.112:908",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -6338,7 +6338,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.35.211.155:939",
+                        "endpoint": "188.114.97.155:939",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -6484,7 +6484,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.96.198:955",
+                        "endpoint": "188.114.98.198:955",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -6630,7 +6630,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.97.241:2408",
+                        "endpoint": "188.114.99.241:2408",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -6776,7 +6776,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.98.34:500",
+                        "endpoint": "162.159.195.34:500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -6922,7 +6922,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.99.77:1701",
+                        "endpoint": "162.159.198.77:1701",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -7068,7 +7068,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.192.120:4500",
+                        "endpoint": "8.35.211.120:4500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -7214,7 +7214,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.193.163:854",
+                        "endpoint": "188.114.96.163:854",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -7360,7 +7360,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.195.206:894",
+                        "endpoint": "188.114.97.206:894",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -7506,7 +7506,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.197.249:908",
+                        "endpoint": "188.114.98.249:908",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -7652,7 +7652,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.198.42:939",
+                        "endpoint": "188.114.99.42:939",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -7798,7 +7798,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.34.146.85:955",
+                        "endpoint": "162.159.195.85:955",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -7944,7 +7944,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.35.211.128:2408",
+                        "endpoint": "162.159.198.128:2408",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -8090,7 +8090,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.96.171:500",
+                        "endpoint": "8.35.211.171:500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -8236,7 +8236,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.97.214:1701",
+                        "endpoint": "188.114.96.214:1701",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -8382,7 +8382,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.98.7:4500",
+                        "endpoint": "188.114.97.7:4500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -8528,7 +8528,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.99.50:854",
+                        "endpoint": "188.114.98.50:854",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -8674,7 +8674,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.192.93:894",
+                        "endpoint": "188.114.99.93:894",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -8820,7 +8820,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.193.136:908",
+                        "endpoint": "162.159.195.136:908",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -8966,7 +8966,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.195.179:939",
+                        "endpoint": "162.159.198.179:939",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -9112,7 +9112,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.197.222:955",
+                        "endpoint": "8.35.211.222:955",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -9258,7 +9258,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.198.15:2408",
+                        "endpoint": "188.114.96.15:2408",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -9404,7 +9404,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.34.146.58:500",
+                        "endpoint": "188.114.97.58:500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -9550,7 +9550,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.35.211.101:1701",
+                        "endpoint": "188.114.98.101:1701",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -9696,7 +9696,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.96.144:4500",
+                        "endpoint": "188.114.99.144:4500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -9842,7 +9842,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.97.187:854",
+                        "endpoint": "162.159.195.187:854",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -9988,7 +9988,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.98.230:894",
+                        "endpoint": "162.159.198.230:894",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -10134,7 +10134,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.99.23:908",
+                        "endpoint": "8.35.211.23:908",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -10280,7 +10280,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.192.66:939",
+                        "endpoint": "188.114.96.66:939",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -10426,7 +10426,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.193.109:955",
+                        "endpoint": "188.114.97.109:955",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -10572,7 +10572,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.195.152:2408",
+                        "endpoint": "188.114.98.152:2408",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -10718,7 +10718,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.197.195:500",
+                        "endpoint": "188.114.99.195:500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -10864,7 +10864,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.198.238:1701",
+                        "endpoint": "162.159.195.238:1701",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -11010,7 +11010,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.34.146.31:4500",
+                        "endpoint": "162.159.198.31:4500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -11886,7 +11886,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.192.39:2408",
+                        "endpoint": "162.159.195.39:2408",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -12032,7 +12032,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.193.82:500",
+                        "endpoint": "162.159.198.82:500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -12178,7 +12178,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.195.125:1701",
+                        "endpoint": "8.35.211.125:1701",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -12324,7 +12324,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.197.168:4500",
+                        "endpoint": "188.114.96.168:4500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -12470,7 +12470,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.198.211:854",
+                        "endpoint": "188.114.97.211:854",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -12616,7 +12616,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.34.146.4:894",
+                        "endpoint": "188.114.98.4:894",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -12762,7 +12762,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.35.211.47:908",
+                        "endpoint": "188.114.99.47:908",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -12908,7 +12908,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.96.90:939",
+                        "endpoint": "162.159.195.90:939",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -13054,7 +13054,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.97.133:955",
+                        "endpoint": "162.159.198.133:955",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -13200,7 +13200,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.98.176:2408",
+                        "endpoint": "8.35.211.176:2408",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -13346,7 +13346,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.99.219:500",
+                        "endpoint": "188.114.96.219:500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -13492,7 +13492,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.192.12:1701",
+                        "endpoint": "188.114.97.12:1701",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -13638,7 +13638,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.193.55:4500",
+                        "endpoint": "188.114.98.55:4500",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -13784,7 +13784,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.195.98:854",
+                        "endpoint": "188.114.99.98:854",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -13930,7 +13930,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "162.159.197.141:894",
+                        "endpoint": "162.159.195.141:894",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -14222,7 +14222,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.34.146.227:939",
+                        "endpoint": "8.35.211.227:939",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -14368,7 +14368,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "8.35.211.20:955",
+                        "endpoint": "188.114.96.20:955",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
@@ -14514,7 +14514,7 @@
                             "0.0.0.0/0",
                             "::/0"
                         ],
-                        "endpoint": "188.114.96.63:2408",
+                        "endpoint": "188.114.97.63:2408",
                         "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
                     }
                 ],
