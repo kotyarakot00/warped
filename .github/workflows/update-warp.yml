@@ -42,17 +42,27 @@ jobs:
           v4 = data["config"]["interface"]["addresses"]["v4"] + "/32"
           v6 = data["config"]["interface"]["addresses"]["v6"] + "/128"
           peer_pub = data["config"]["peers"][0]["public_key"]
-          reserved = list(base64.b64decode(data["config"]["client_id"]))
 
           with open("warp.json", "r", encoding="utf-8") as f:
               nodes = json.load(f)
 
           for node in nodes:
+              # Чиним DNS на Quad9, чтобы не упираться в заблокированный 1.1.1.1
+              if "dns" in node:
+                  node["dns"]["servers"] = ["9.9.9.9", "149.112.112.112"]
+
+              # Заворачиваем весь трафик (включая порт 53) в туннель warp
+              if "routing" in node:
+                  node["routing"]["rules"] = [
+                      {"network": "tcp,udp", "outboundTag": "warp", "type": "field"}
+                  ]
+
               for out in node.get("outbounds", []):
                   if out.get("protocol") == "wireguard":
                       out["settings"]["secretKey"] = priv_b64
                       out["settings"]["address"] = [v4, v6]
-                      out["settings"]["reserved"] = reserved
+                      out["settings"]["mtu"] = 1280
+                      out["settings"].pop("reserved", None)
                       out["settings"]["peers"][0]["publicKey"] = peer_pub
 
           with open("warp.json", "w", encoding="utf-8") as f:
@@ -64,5 +74,5 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add warp.json
-          git commit -m "Update WARP keys" || exit 0
+          git commit -m "Fix WARP config and update keys" || exit 0
           git push
