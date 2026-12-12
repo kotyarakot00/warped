@@ -30,8 +30,9 @@ jobs:
               serialization.PublicFormat.Raw
           )).decode()
 
+          api_url = "https://" + "api." + "cloudflareclient" + ".com/v0a2158/reg"
           req = urllib.request.Request(
-              "https://cloudflareclient.com",
+              api_url,
               data=json.dumps({"key": pub_b64, "tos": "2026-01-01T00:00:00.000Z"}).encode(),
               headers={"Content-Type": "application/json", "User-Agent": "okhttp/3.12.1"}
           )
