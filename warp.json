@@ -128,7 +128,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 1 (188.114.96.x)",
+    "remarks": "WARP 1",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -274,7 +274,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 2 (188.114.97.x)",
+    "remarks": "WARP 2",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -420,7 +420,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 3 (188.114.98.x)",
+    "remarks": "WARP 3",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -566,7 +566,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 4 (188.114.99.x)",
+    "remarks": "WARP 4",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -712,7 +712,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 5 (162.159.192.x)",
+    "remarks": "WARP 5",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -858,7 +858,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 6 (162.159.193.x)",
+    "remarks": "WARP 6",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -1004,7 +1004,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 7 (162.159.195.x)",
+    "remarks": "WARP 7",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -1150,7 +1150,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 8 (162.159.197.x)",
+    "remarks": "WARP 8",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -1296,7 +1296,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 9 (162.159.198.x)",
+    "remarks": "WARP 9",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -1442,7 +1442,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 10 (8.34.146.x)",
+    "remarks": "WARP 10",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -1588,7 +1588,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 11 (8.35.211.x)",
+    "remarks": "WARP 11",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -1734,7 +1734,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 12 (188.114.96.x)",
+    "remarks": "WARP 12",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -1880,7 +1880,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 13 (188.114.97.x)",
+    "remarks": "WARP 13",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -2026,7 +2026,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 14 (188.114.98.x)",
+    "remarks": "WARP 14",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -2172,7 +2172,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 15 (188.114.99.x)",
+    "remarks": "WARP 15",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -2318,7 +2318,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 16 (162.159.192.x)",
+    "remarks": "WARP 16",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -2464,7 +2464,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 17 (162.159.193.x)",
+    "remarks": "WARP 17",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -2610,7 +2610,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 18 (162.159.195.x)",
+    "remarks": "WARP 18",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -2756,7 +2756,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 19 (162.159.197.x)",
+    "remarks": "WARP 19",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -2902,7 +2902,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 20 (162.159.198.x)",
+    "remarks": "WARP 20",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -3048,7 +3048,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 21 (8.34.146.x)",
+    "remarks": "WARP 21",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -3194,7 +3194,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 22 (8.35.211.x)",
+    "remarks": "WARP 22",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -3340,7 +3340,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 23 (188.114.96.x)",
+    "remarks": "WARP 23",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -3486,7 +3486,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 24 (188.114.97.x)",
+    "remarks": "WARP 24",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -3632,7 +3632,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 25 (188.114.98.x)",
+    "remarks": "WARP 25",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -3778,7 +3778,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 26 (188.114.99.x)",
+    "remarks": "WARP 26",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -3924,7 +3924,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 27 (162.159.192.x)",
+    "remarks": "WARP 27",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -4070,7 +4070,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 28 (162.159.193.x)",
+    "remarks": "WARP 28",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -4216,7 +4216,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 29 (162.159.195.x)",
+    "remarks": "WARP 29",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -4362,7 +4362,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 30 (162.159.197.x)",
+    "remarks": "WARP 30",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -4508,7 +4508,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 31 (162.159.198.x)",
+    "remarks": "WARP 31",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -4654,7 +4654,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 32 (8.34.146.x)",
+    "remarks": "WARP 32",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -4800,7 +4800,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 33 (8.35.211.x)",
+    "remarks": "WARP 33",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -4946,7 +4946,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 34 (188.114.96.x)",
+    "remarks": "WARP 34",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -5092,7 +5092,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 35 (188.114.97.x)",
+    "remarks": "WARP 35",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -5238,7 +5238,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 36 (188.114.98.x)",
+    "remarks": "WARP 36",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -5384,7 +5384,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 37 (188.114.99.x)",
+    "remarks": "WARP 37",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -5530,7 +5530,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 38 (162.159.192.x)",
+    "remarks": "WARP 38",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -5676,7 +5676,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 39 (162.159.193.x)",
+    "remarks": "WARP 39",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -5822,7 +5822,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 40 (162.159.195.x)",
+    "remarks": "WARP 40",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -5968,7 +5968,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 41 (162.159.197.x)",
+    "remarks": "WARP 41",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -6114,7 +6114,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 42 (162.159.198.x)",
+    "remarks": "WARP 42",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -6260,7 +6260,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 43 (8.34.146.x)",
+    "remarks": "WARP 43",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -6406,7 +6406,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 44 (8.35.211.x)",
+    "remarks": "WARP 44",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -6552,7 +6552,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 45 (188.114.96.x)",
+    "remarks": "WARP 45",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -6698,7 +6698,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 46 (188.114.97.x)",
+    "remarks": "WARP 46",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -6844,7 +6844,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 47 (188.114.98.x)",
+    "remarks": "WARP 47",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -6990,7 +6990,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 48 (188.114.99.x)",
+    "remarks": "WARP 48",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -7136,7 +7136,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 49 (162.159.192.x)",
+    "remarks": "WARP 49",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -7282,7 +7282,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 50 (162.159.193.x)",
+    "remarks": "WARP 50",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -7428,7 +7428,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 51 (162.159.195.x)",
+    "remarks": "WARP 51",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -7574,7 +7574,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 52 (162.159.197.x)",
+    "remarks": "WARP 52",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -7720,7 +7720,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 53 (162.159.198.x)",
+    "remarks": "WARP 53",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -7866,7 +7866,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 54 (8.34.146.x)",
+    "remarks": "WARP 54",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -8012,7 +8012,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 55 (8.35.211.x)",
+    "remarks": "WARP 55",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -8158,7 +8158,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 56 (188.114.96.x)",
+    "remarks": "WARP 56",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -8304,7 +8304,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 57 (188.114.97.x)",
+    "remarks": "WARP 57",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -8450,7 +8450,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 58 (188.114.98.x)",
+    "remarks": "WARP 58",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -8596,7 +8596,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 59 (188.114.99.x)",
+    "remarks": "WARP 59",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -8742,7 +8742,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 60 (162.159.192.x)",
+    "remarks": "WARP 60",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -8888,7 +8888,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 61 (162.159.193.x)",
+    "remarks": "WARP 61",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -9034,7 +9034,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 62 (162.159.195.x)",
+    "remarks": "WARP 62",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -9180,7 +9180,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 63 (162.159.197.x)",
+    "remarks": "WARP 63",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -9326,7 +9326,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 64 (162.159.198.x)",
+    "remarks": "WARP 64",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -9472,7 +9472,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 65 (8.34.146.x)",
+    "remarks": "WARP 65",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -9618,7 +9618,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 66 (8.35.211.x)",
+    "remarks": "WARP 66",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -9764,7 +9764,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 67 (188.114.96.x)",
+    "remarks": "WARP 67",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -9910,7 +9910,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 68 (188.114.97.x)",
+    "remarks": "WARP 68",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -10056,7 +10056,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 69 (188.114.98.x)",
+    "remarks": "WARP 69",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -10202,7 +10202,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 70 (188.114.99.x)",
+    "remarks": "WARP 70",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -10348,7 +10348,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 71 (162.159.192.x)",
+    "remarks": "WARP 71",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -10494,7 +10494,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 72 (162.159.193.x)",
+    "remarks": "WARP 72",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -10640,7 +10640,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 73 (162.159.195.x)",
+    "remarks": "WARP 73",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -10786,7 +10786,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 74 (162.159.197.x)",
+    "remarks": "WARP 74",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -10932,7 +10932,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 75 (162.159.198.x)",
+    "remarks": "WARP 75",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -11078,7 +11078,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 76 (8.34.146.x)",
+    "remarks": "WARP 76",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -11224,7 +11224,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 77 (8.35.211.x)",
+    "remarks": "WARP 77",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -11370,7 +11370,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 78 (188.114.96.x)",
+    "remarks": "WARP 78",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -11516,7 +11516,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 79 (188.114.97.x)",
+    "remarks": "WARP 79",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -11662,7 +11662,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 80 (188.114.98.x)",
+    "remarks": "WARP 80",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -11808,7 +11808,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 81 (188.114.99.x)",
+    "remarks": "WARP 81",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -11954,7 +11954,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 82 (162.159.192.x)",
+    "remarks": "WARP 82",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -12100,7 +12100,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 83 (162.159.193.x)",
+    "remarks": "WARP 83",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -12246,7 +12246,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 84 (162.159.195.x)",
+    "remarks": "WARP 84",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -12392,7 +12392,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 85 (162.159.197.x)",
+    "remarks": "WARP 85",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -12538,7 +12538,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 86 (162.159.198.x)",
+    "remarks": "WARP 86",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -12684,7 +12684,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 87 (8.34.146.x)",
+    "remarks": "WARP 87",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -12830,7 +12830,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 88 (8.35.211.x)",
+    "remarks": "WARP 88",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -12976,7 +12976,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 89 (188.114.96.x)",
+    "remarks": "WARP 89",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -13122,7 +13122,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 90 (188.114.97.x)",
+    "remarks": "WARP 90",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -13268,7 +13268,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 91 (188.114.98.x)",
+    "remarks": "WARP 91",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -13414,7 +13414,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 92 (188.114.99.x)",
+    "remarks": "WARP 92",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -13560,7 +13560,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 93 (162.159.192.x)",
+    "remarks": "WARP 93",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -13706,7 +13706,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 94 (162.159.193.x)",
+    "remarks": "WARP 94",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -13852,7 +13852,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 95 (162.159.195.x)",
+    "remarks": "WARP 95",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -13998,7 +13998,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 96 (162.159.197.x)",
+    "remarks": "WARP 96",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -14144,7 +14144,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 97 (162.159.198.x)",
+    "remarks": "WARP 97",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -14290,7 +14290,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 98 (8.34.146.x)",
+    "remarks": "WARP 98",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -14436,7 +14436,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 99 (8.35.211.x)",
+    "remarks": "WARP 99",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
@@ -14582,7 +14582,7 @@
             "tag": "noise-out"
         }
     ],
-    "remarks": "WARP 100 (188.114.96.x)",
+    "remarks": "WARP 100",
     "routing": {
         "domainStrategy": "IPIfNonMatch",
         "rules": [
