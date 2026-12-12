@@ -1,0 +1,5 @@
+$eps = @("188.114.96.1:2408", "188.114.97.170:4500", "162.159.192.1:2408", "162.159.193.5:500", "188.114.96.191:1701", "162.159.192.150:854", "188.114.98.224:894", "162.159.195.10:908", "188.114.99.50:2408", "162.159.193.100:4500")
+$base = Get-Content "$env:USERPROFILE\Downloads\XrayWARP_11.json" -Raw
+$list = for ($i = 0; $i -lt $eps.Count; $i++) { $n = $i + 1; $base -replace '"endpoint":\s*"[^"]+"', "`"endpoint`": `"$($eps[$i])`"" -replace '"remarks":\s*"[^"]+"', "`"remarks`": `"WARP $n`"" }
+("[" + ($list -join ",") + "]") | Set-Clipboard
+Write-Host "Готово! Скопировано в буфер."
