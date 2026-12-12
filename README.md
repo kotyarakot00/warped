@@ -1,4 +1,4 @@
-# 🛡️ Warped — Подписка Cloudflare WARP (AWG 2.0)
+# 🔗 Warped — Подписка Cloudflare WARP (AWG 2.0)
 
 Готовая конфигурация из **100 узлов Cloudflare WARP** с обфускацией трафика (**AmneziaWG 2.0 / Xray noises**) для стабильной работы **Discord**, **Roblox** (включая корректную загрузку обложек, аватарок и CDN) и других сервисов.
 
